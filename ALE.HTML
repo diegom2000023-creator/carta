@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta para mi niña hermosa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --rosa-1: #ffd6e8;
+      --rosa-2: #ffc0d9;
+      --accent: #ff5c8a;
+      --text: #3b2a2a;
+    }
+    *{box-sizing: border-box; margin:0; padding:0}
+    html,body{
+      height:100%;
+      font-family:'Poppins',system-ui,Arial,sans-serif;
+      background: linear-gradient(135deg, var(--rosa-1), var(--rosa-2));
+      background-attachment: fixed;
+      color:var(--text);
+    }
+    .page{
+      min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px;
+    }
+    .card{
+      background:rgba(255,255,255,0.92);backdrop-filter: blur(6px);border-radius:18px;padding:28px;max-width:880px;width:100%;box-shadow:0 12px 30px rgba(0,0,0,0.12);display:grid;grid-template-columns:360px 1fr;gap:20px;align-items:center;
+    }
+    .hero{
+      border-radius:14px;overflow:hidden;border:6px solid rgba(255,255,255,0.6);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.2));
+    }
+    .hero img{width:100%;height:240px;object-fit:cover;border-radius:10px;box-shadow:0 8px 18px rgba(0,0,0,0.08)}
+    .img-note{font-size:13px;color:#6b4b5a;margin-top:10px}
+
+    h1{font-family:'Great Vibes', cursive;font-size:44px;margin:0;color:var(--accent);}
+    h2{margin:6px 0 14px 0;font-weight:600;color:#6b3a4a}
+    p.letra{line-height:1.6;margin:0 0 14px 0;font-size:16px}
+    .heart{font-size:26px;color:var(--accent);display:inline-block;vertical-align:middle;margin-left:6px}
+
+    .meta{display:flex;gap:8px;align-items:center;margin-top:12px}
+    .btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:none;font-weight:600;cursor:pointer;box-shadow:0 6px 18px rgba(255,92,138,0.18)}
+    .btn:active{transform:translateY(1px)}
+
+    /* responsive */
+    @media (max-width:820px){
+      .card{grid-template-columns:1fr;}
+      .hero img{height:280px}
+    }
+
+    /* small decorative hearts */
+    .hearts{position:absolute;left:12px;top:12px;opacity:0.08;font-size:120px;color:var(--accent);pointer-events:none}
+
+    /* print rules */
+    @media print{
+      body{background:white}
+      .page{padding:0}
+      .card{box-shadow:none;border-radius:0}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="hearts">❤ ❤ ❤</div>
+    <article class="card" role="article">
+      <div class="hero">
+        <!-- Inserta aquí tus imágenes dentro de la carpeta "imágenes" -->
+        <img src="ima/al3.jpg" alt="I love you my girl">
+        <div class="img-note">TE AMOOOOO <code><3/gracias por estar aqui, y muchos años mas siempre juntos</code></div>
+        <div style="margin-top:14px;text-align:center">
+          <button class="btn" onclick="window.print()">Imprimir carta</button>
+        </div>
+      </div>
+
+      <div style="padding:6px 6px 6px 8px">
+        <h1>Para mi amor hermosa</h1>
+        <h2>Mi queridisima Ale <span class="heart">❤</span></h2>
+
+        <p class="letra">Mi princesa hermosa:</p>
+
+        <p class="letra">Quiero decirte cuánto te amo de verdad. Eres el amor de mi vida y le doy gracias a Dios por haberte puesto en mi camino. Sé que todavía no nos hemos visto en persona y siento la falta que nos hacemos mutuamente, pero confío en que pronto llegará el momento en que nos volvamos a ver.</p>
+
+        <p class="letra">Eres la razón por la que despierto con ganas de comenzar un nuevo día; eres la primera persona en quien pienso cuando me levanto y la última en quien pienso antes de dormirme. Sentirte y abrazarte es lo que más necesito.</p>
+
+        <p class="letra">La vida nos ha puesto muchas pruebas para demostrar lo grande que puede ser nuestro amor. Sé que, mientras nos apoyemos el uno al otro, podremos enfrentar cada reto juntos. Me importas profundamente: esforzarme y luchar por ti, seguir conquistándote día a día, es lo que me mantiene motivado.</p>
+
+        <p class="letra">Eres mi motivación. Cada repetición en el gimnasio la hago por ti; cada centavo que gano, lo hago pensando en darte lo mejor. Tal vez no tenga el físico perfecto, tal vez no sea el más guapo ni tenga mucho dinero, pero sí te ofrezco un amor sincero, inmenso y solo para ti.</p>
+
+        <p class="letra">Gracias por haber llegado a mi vida y por nunca dejarme solo. Eres mi compañera y yo seré siempre tu compañía. No importa los malos sueños o los pensamientos negativos que aparezcan: son solo eso, imaginaciones. Lo que sentimos en la vida real es real, y mi amor no busca el sexo; busca una relación bonita, honesta y tierna contigo.</p>
+
+        <p class="letra">Prometo esforzarme por ser el mejor novio, el mejor esposo y, algún día, el mejor padre —y, en un futuro lejano, un abuelo amoroso para la familia que formaremos. Te amo con toda mi alma: mi corazón y mi mente pueden cansarse, pero el alma es eterna, y mi amor por ti va más allá de lo eterno.</p>
+
+        <p class="letra">Eres mi todo. Te amo, mi amor.</p>
+
+        <p class="letra" style="margin-top:22px;font-weight:600">Con todo mi amor,</p>
+        <p class="letra" style="font-family:'Great Vibes',cursive;font-size:20px;margin-top:2px">Mi Ale <span style="color:var(--accent)">❤</span></p>
+
+        <div class="meta">
+          <small style="color:#84586f">HECHO POR TU CALDO DE FRIJOL MI AMOR :3<code>/</code> LOVE YOU ALE <3 <code></code>.</small>
+        </div>
+      </div>
+    </article> 
+  </div>
+</body>
+</html>
